@@ -1,7 +1,7 @@
 # Name = ChinaIPs
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-11-28 10:28:48
+# Update = 2026-11-29 09:02:14
 # Total = 19619
 
 IP-CIDR,1.0.1.0/24,no-resolve

@@ -1,7 +1,7 @@
 # Name = iQIYIIntl
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-11-28 10:29:03
+# Update = 2026-11-29 09:02:32
 # Total = 21
 
 IP-CIDR,104.85.165.17/32,no-resolve

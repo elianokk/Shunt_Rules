@@ -1,8 +1,8 @@
 # Name = GeoSite_CN
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-11-25 11:22:07
-# Total = 7925
+# Update = 2026-11-29 09:02:26
+# Total = 7922
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ai.zhaomi.cn
@@ -247,7 +247,6 @@ DOMAIN-SUFFIX,360doc.com
 DOMAIN-SUFFIX,360huzhubao.com
 DOMAIN-SUFFIX,360jie.com
 DOMAIN-SUFFIX,360jinrong.net
-DOMAIN-SUFFIX,360jq.com
 DOMAIN-SUFFIX,360kan.com
 DOMAIN-SUFFIX,360kuai.com
 DOMAIN-SUFFIX,360os.com
@@ -487,7 +486,6 @@ DOMAIN-SUFFIX,917.com
 DOMAIN-SUFFIX,91danji.com
 DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,91shenfan.com
-DOMAIN-SUFFIX,91yunxiao.com
 DOMAIN-SUFFIX,95015.com
 DOMAIN-SUFFIX,95095.com
 DOMAIN-SUFFIX,95306.cn
@@ -1950,6 +1948,7 @@ DOMAIN-SUFFIX,cn-ha.mqtt.io.mi.com
 DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com
 DOMAIN-SUFFIX,cn-hongkong.aliyuncs.com
 DOMAIN-SUFFIX,cn-shanghai.aliyuncs.com
+DOMAIN-SUFFIX,cn.pool.ntp.org
 DOMAIN-SUFFIX,cnanzhi.com
 DOMAIN-SUFFIX,cnb.cool
 DOMAIN-SUFFIX,cnb.space
@@ -3995,7 +3994,6 @@ DOMAIN-SUFFIX,jingdonghealth.cn
 DOMAIN-SUFFIX,jingdongjinrong.com
 DOMAIN-SUFFIX,jingheiot.com
 DOMAIN-SUFFIX,jingjiribao.cn
-DOMAIN-SUFFIX,jinglingbiaozhu.com
 DOMAIN-SUFFIX,jingpinhui.com
 DOMAIN-SUFFIX,jingpt.com
 DOMAIN-SUFFIX,jingxi.com
@@ -4495,6 +4493,7 @@ DOMAIN-SUFFIX,lenovo.com.cn
 DOMAIN-SUFFIX,lenovo.net
 DOMAIN-SUFFIX,lenovocare.com.cn
 DOMAIN-SUFFIX,lenovocloudos.com
+DOMAIN-SUFFIX,lenovocust.cn
 DOMAIN-SUFFIX,lenovoeservice.com
 DOMAIN-SUFFIX,lenovofile.com
 DOMAIN-SUFFIX,lenovofoundation.cn
@@ -4593,6 +4592,7 @@ DOMAIN-SUFFIX,lkkbrand.com
 DOMAIN-SUFFIX,llsapp.com
 DOMAIN-SUFFIX,llscdn.com
 DOMAIN-SUFFIX,llsserver.com
+DOMAIN-SUFFIX,lnlib.net
 DOMAIN-SUFFIX,local-ip.online
 DOMAIN-SUFFIX,lofter.com
 DOMAIN-SUFFIX,log-global.aliyuncs.com
@@ -5470,7 +5470,6 @@ DOMAIN-SUFFIX,qcloudtt.com
 DOMAIN-SUFFIX,qcloudwaf.com
 DOMAIN-SUFFIX,qd-metro.com
 DOMAIN-SUFFIX,qd.ink
-DOMAIN-SUFFIX,qd8.com
 DOMAIN-SUFFIX,qdmm.com
 DOMAIN-SUFFIX,qdwebim.com
 DOMAIN-SUFFIX,qeodns.com
@@ -5853,7 +5852,6 @@ DOMAIN-SUFFIX,shedunews.net
 DOMAIN-SUFFIX,shejijia.com
 DOMAIN-SUFFIX,shellpub.com
 DOMAIN-SUFFIX,shelter-china.com
-DOMAIN-SUFFIX,shelterdome.net
 DOMAIN-SUFFIX,shengdaosoft.com
 DOMAIN-SUFFIX,shengpay.com
 DOMAIN-SUFFIX,shengqugames.com
@@ -7446,7 +7444,6 @@ DOMAIN-SUFFIX,yfcalc.com
 DOMAIN-SUFFIX,yfcdn.net
 DOMAIN-SUFFIX,yfcloud.com
 DOMAIN-SUFFIX,yfdts.net
-DOMAIN-SUFFIX,yfp2p.net
 DOMAIN-SUFFIX,yfscdn.net
 DOMAIN-SUFFIX,ygduoyi.com
 DOMAIN-SUFFIX,yh31.com

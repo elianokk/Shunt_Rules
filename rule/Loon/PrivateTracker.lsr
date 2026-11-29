@@ -1,7 +1,7 @@
 # Name = PrivateTracker
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-11-28 10:29:01
+# Update = 2026-11-29 09:02:30
 # Total = 248
 
 IP-CIDR,207.241.226.111/32,no-resolve

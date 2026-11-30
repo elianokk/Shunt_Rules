@@ -1,7 +1,7 @@
 # Name = Privacy
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-11-29 09:02:30
+# Update = 2026-11-30 09:48:10
 # Total = 39936
 
 IP-CIDR,0.0.0.1/32,no-resolve

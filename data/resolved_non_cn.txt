@@ -120,6 +120,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk # 命中海外防线
 DOMAIN-SUFFIX,alibabacloud.com.my # 命中海外防线
 DOMAIN-SUFFIX,alibabacloud.com.sg # 命中海外防线
 DOMAIN-SUFFIX,alibabacloud.com.tw # 命中海外防线
+DOMAIN-SUFFIX,alibabacloudsso.com # 命中海外防线
 DOMAIN-SUFFIX,alicloud.com # 命中海外防线
 DOMAIN-SUFFIX,alimama.alicdn.com # 命中广告剧毒库
 DOMAIN-SUFFIX,alog.umeng.com # 命中广告剧毒库

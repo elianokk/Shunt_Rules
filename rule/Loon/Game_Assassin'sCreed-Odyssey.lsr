@@ -1,7 +1,7 @@
 # Name = Game_Assassin'sCreed-Odyssey
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-11-30 09:48:12
+# Update = 2026-12-01 17:14:28
 # Total = 15
 
 IP-CIDR,104.75.245.0/24,no-resolve

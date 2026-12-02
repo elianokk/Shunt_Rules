@@ -13,6 +13,7 @@ huggingface
 jetbrains-ai
 liveperson
 manus
+meta-ai
 openai
 perplexity
 poe

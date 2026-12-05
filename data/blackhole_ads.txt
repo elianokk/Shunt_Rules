@@ -2488,6 +2488,8 @@ full:metrics.21-school.ru
 full:metrika.kontur.ru
 full:misa-prod.s3.ap-northeast-1.amazonaws.com
 full:new-adv.ozon.ru
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
 full:o33249.ingest.sentry.io
 full:o33249.ingest.us.sentry.io
 full:o4504926511693824.ingest.sentry.io

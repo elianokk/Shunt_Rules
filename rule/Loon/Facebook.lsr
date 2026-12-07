@@ -1,7 +1,7 @@
 # Name = Facebook
-# Author = Keviin560
-# REPO = https://github.com/Keviin560/Shunt_Rules
-# Update = 2026-10-22 07:01:43
+# Author = elianokk
+# REPO = https://github.com/elianokk/Shunt_Rules
+# Update = 2026-12-07 09:43:13
 # Total = 569
 
 IP-CIDR,108.168.176.192/26,no-resolve

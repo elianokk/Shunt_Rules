@@ -1,7 +1,7 @@
 # Name = ChinaMaxNoMedia
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:43:12
+# Update = 2026-12-08 14:39:30
 # Total = 122650
 
 IP-CIDR,0.0.0.0/32,no-resolve

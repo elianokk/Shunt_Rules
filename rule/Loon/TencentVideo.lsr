@@ -1,7 +1,7 @@
 # Name = TencentVideo
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:43:18
+# Update = 2026-12-08 14:39:37
 # Total = 51
 
 IP-CIDR,58.49.111.117/32,no-resolve

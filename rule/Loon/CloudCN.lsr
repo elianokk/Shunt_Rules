@@ -1,7 +1,7 @@
 # Name = CloudCN
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:43:19
+# Update = 2026-12-08 14:39:38
 # Total = 231
 
 IP-CIDR,1.116.116.0/22,no-resolve

@@ -1,7 +1,7 @@
 # Name = China
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:42:58
+# Update = 2026-12-08 14:39:17
 # Total = 3719
 
 IP-CIDR,1.255.62.0/24,no-resolve

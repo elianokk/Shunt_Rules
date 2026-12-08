@@ -1,7 +1,7 @@
 # Name = ByteDance
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:42:57
+# Update = 2026-12-08 14:39:16
 # Total = 372
 
 IP-CIDR,114.246.10.65/32,no-resolve

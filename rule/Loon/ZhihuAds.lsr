@@ -1,7 +1,7 @@
 # Name = ZhihuAds
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:43:18
+# Update = 2026-12-08 14:39:38
 # Total = 5
 
 IP-CIDR,118.89.204.198/32,no-resolve

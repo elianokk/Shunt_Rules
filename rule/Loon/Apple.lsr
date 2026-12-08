@@ -1,7 +1,7 @@
 # Name = Apple
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:42:57
+# Update = 2026-12-08 14:39:16
 # Total = 1581
 
 IP-CIDR,139.178.128.0/18,no-resolve

@@ -1,7 +1,7 @@
 # Name = DMM
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:43:12
+# Update = 2026-12-08 14:39:31
 # Total = 20
 
 IP-CIDR,125.6.189.7/32,no-resolve

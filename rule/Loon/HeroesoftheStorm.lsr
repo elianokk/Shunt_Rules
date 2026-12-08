@@ -1,7 +1,7 @@
 # Name = HeroesoftheStorm
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-07 09:43:14
+# Update = 2026-12-08 14:39:33
 # Total = 9
 
 IP-CIDR,103.4.114.233/32,no-resolve

@@ -1,12 +1,13 @@
 # Name = GeoSite_CN
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-06 09:27:54
-# Total = 8111
+# Update = 2026-12-10 16:43:05
+# Total = 8112
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ai.zhaomi.cn
 DOMAIN,api.alibabacloud.com
+DOMAIN,api.blipsandchitz.me
 DOMAIN,app.moegirl.org.cn
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,cn.alibabacloud.com
@@ -5755,8 +5756,6 @@ DOMAIN-SUFFIX,qwdjapp.com
 DOMAIN-SUFFIX,qweather.com
 DOMAIN-SUFFIX,qweather.net
 DOMAIN-SUFFIX,qweatherapi.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwps.cn
 DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,qyer.com
@@ -6275,6 +6274,7 @@ DOMAIN-SUFFIX,szpgm.com
 DOMAIN-SUFFIX,szse.cn
 DOMAIN-SUFFIX,szsi.cn
 DOMAIN-SUFFIX,szu.app
+DOMAIN-SUFFIX,szu.moe
 DOMAIN-SUFFIX,szzfgjj.com
 DOMAIN-SUFFIX,t-head.cn
 DOMAIN-SUFFIX,t00ls.cc
@@ -7702,6 +7702,7 @@ DOMAIN-SUFFIX,yonyoucloud.com
 DOMAIN-SUFFIX,yooc.me
 DOMAIN-SUFFIX,yoojia.com
 DOMAIN-SUFFIX,youba.com
+DOMAIN-SUFFIX,youbianku.com
 DOMAIN-SUFFIX,youboy.com
 DOMAIN-SUFFIX,youcash.com
 DOMAIN-SUFFIX,youdao.com

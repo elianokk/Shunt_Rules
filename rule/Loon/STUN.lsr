@@ -1,7 +1,7 @@
 # Name = STUN
 # Author = elianokk
 # REPO = https://github.com/elianokk/Shunt_Rules
-# Update = 2026-12-09 12:32:44
+# Update = 2026-12-10 16:43:05
 # Total = 366
 
 IP-CIDR,2001:4060:1:1005::10:32,no-resolve

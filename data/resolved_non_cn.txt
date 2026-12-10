@@ -2,7 +2,6 @@ DOMAIN,ads3-normal-hl.zijieapi.com # 命中广告剧毒库
 DOMAIN,ads3-normal.zijieapi.com # 命中广告剧毒库
 DOMAIN,ads5-normal-hl.zijieapi.com # 命中广告剧毒库
 DOMAIN,ads5-normal.zijieapi.com # 命中广告剧毒库
-DOMAIN,api.blipsandchitz.me # Blacklisted IP: 172.66.40.157
 DOMAIN,apilog-web.acfun.cn # 命中广告剧毒库
 DOMAIN,chinapower.csis.org # 命中海外防线
 DOMAIN,log-sdk.gifshow.com # 命中广告剧毒库
@@ -347,7 +346,6 @@ DOMAIN-SUFFIX,stat.y.qq.com # 命中广告剧毒库
 DOMAIN-SUFFIX,stat.youku.com # 命中广告剧毒库
 DOMAIN-SUFFIX,statis.api.3g.youku.com # 命中广告剧毒库
 DOMAIN-SUFFIX,stats.music.xiaomi.com # 命中广告剧毒库
-DOMAIN-SUFFIX,szu.moe # Blacklisted IP: 172.67.221.143
 DOMAIN-SUFFIX,t00ls.net # Blacklisted IP: 104.21.18.55
 DOMAIN-SUFFIX,tajs.qq.com # 命中广告剧毒库
 DOMAIN-SUFFIX,tcbox.baidu.com # 命中广告剧毒库
@@ -414,14 +412,13 @@ DOMAIN-SUFFIX,v6-adashx.ut.youku.com # 命中广告剧毒库
 DOMAIN-SUFFIX,w.cnzz.com # 命中广告剧毒库
 DOMAIN-SUFFIX,wangmeng.baidu.com # 命中广告剧毒库
 DOMAIN-SUFFIX,webnovel.com # 命中海外防线
-DOMAIN-SUFFIX,wenpai.org # Blacklisted IP: 104.21.17.199
+DOMAIN-SUFFIX,wenpai.org # Blacklisted IP: 172.67.178.64
 DOMAIN-SUFFIX,wit.qq.com # 命中广告剧毒库
 DOMAIN-SUFFIX,wkctj.baidu.com # 命中广告剧毒库
 DOMAIN-SUFFIX,wm.baidu.com # 命中广告剧毒库
 DOMAIN-SUFFIX,wuliao.epro.sogou.com # 命中广告剧毒库
 DOMAIN-SUFFIX,yk-ssp.ad.youku.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ykad-data.youku.com # 命中广告剧毒库
-DOMAIN-SUFFIX,youbianku.com # Blacklisted IP: 104.26.15.88
 DOMAIN-SUFFIX,youdaoads.com # 命中广告剧毒库
 DOMAIN-SUFFIX,yunlaopo.cc # 命中广告剧毒库
 DOMAIN-SUFFIX,yunlaopo.com # 命中广告剧毒库

@@ -1590,10 +1590,10 @@
     "rule_count": 5402
   },
   "GeoSite_CN": {
-    "src_hash": "c730c3794489e02dc1499e09d6fc61bb",
-    "updated_at": 1796520462,
+    "src_hash": "7092d71ff961a407183d534f96fe9974",
+    "updated_at": 1796892174,
     "gen_ver": "v6.3",
-    "rule_count": 8111
+    "rule_count": 8112
   },
   "Gettyimages": {
     "src_hash": "4f00b938cca68b03731b209bd6589f12",
@@ -2941,7 +2941,7 @@
   },
   "STUN": {
     "src_hash": "a4c3af18f5801c1d71903be7bc24f5f0",
-    "updated_at": 1796790754,
+    "updated_at": 1796892174,
     "gen_ver": "v6.3",
     "rule_count": 366
   },
@@ -3151,7 +3151,7 @@
   },
   "Stripe": {
     "src_hash": "c49c6c0596e6f512ec8d561d84405d7c",
-    "updated_at": 1796790754,
+    "updated_at": 1796892174,
     "gen_ver": "v6.3",
     "rule_count": 1
   },
@@ -4146,10 +4146,10 @@
     "rule_count": 3
   },
   "AI_Rules": {
-    "src_hash": "bc6929f2a9aa8850f9a86ef60af592a8",
-    "updated_at": 1796436869,
+    "src_hash": "3db873026d2a9b84e8d680c4745f711e",
+    "updated_at": 1796892174,
     "gen_ver": "v6.3",
-    "rule_count": 222
+    "rule_count": 224
   },
   "Game_CN": {
     "src_hash": "1f1520e500dafe1e916c0cec42cb2e50",

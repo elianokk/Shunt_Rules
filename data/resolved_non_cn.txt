@@ -29,6 +29,8 @@ DOMAIN-SUFFIX,a.market.xiaomi.com # 命中广告剧毒库
 DOMAIN-SUFFIX,a.youdao.com # 命中广告剧毒库
 DOMAIN-SUFFIX,aaid.umeng.com # 命中广告剧毒库
 DOMAIN-SUFFIX,acjs.aliyun.com # 命中广告剧毒库
+DOMAIN-SUFFIX,ad-cdn.qingting.fm # 命中广告剧毒库
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.api.3g.youku.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.api.mobile.youku.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.browser.qq.com # 命中广告剧毒库
@@ -36,7 +38,9 @@ DOMAIN-SUFFIX,ad.intl.xiaomi.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.m.iqiyi.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.mi.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.mobile.youku.com # 命中广告剧毒库
+DOMAIN-SUFFIX,ad.qingting.fm # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.qq.com # 命中广告剧毒库
+DOMAIN-SUFFIX,ad.qtfm.cn # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.qun.qq.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.tencentmusic.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ad.toutiao.com # 命中广告剧毒库
@@ -61,6 +65,8 @@ DOMAIN-SUFFIX,adbehavior.ximalaya.com # 命中广告剧毒库
 DOMAIN-SUFFIX,adbkwai.com # 命中广告剧毒库
 DOMAIN-SUFFIX,adfilter.imtt.qq.com # 命中广告剧毒库
 DOMAIN-SUFFIX,adkwai.com # 命中广告剧毒库
+DOMAIN-SUFFIX,adlaunch.qingting.fm # 命中广告剧毒库
+DOMAIN-SUFFIX,adlaunch.qtfm.cn # 命中广告剧毒库
 DOMAIN-SUFFIX,admob.xiaomi.com # 命中广告剧毒库
 DOMAIN-SUFFIX,admusicpic.music.126.net # 命中广告剧毒库
 DOMAIN-SUFFIX,adnet.qq.com # 命中广告剧毒库

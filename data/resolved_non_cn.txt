@@ -403,7 +403,6 @@ DOMAIN-SUFFIX,ttoverseaus.net # 命中海外防线
 DOMAIN-SUFFIX,ttwstatic.com # 命中海外防线
 DOMAIN-SUFFIX,ubmcvideo.baidustatic.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ugdtimg.com # 命中广告剧毒库
-DOMAIN-SUFFIX,ugnas.cloud # Blacklisted IP: 104.18.4.148
 DOMAIN-SUFFIX,ulogs.umeng.com # 命中广告剧毒库
 DOMAIN-SUFFIX,ulogs.umengcloud.com # 命中广告剧毒库
 DOMAIN-SUFFIX,union.baidu.com # 命中广告剧毒库

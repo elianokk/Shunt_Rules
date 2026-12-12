@@ -1584,16 +1584,16 @@
     "rule_count": 13
   },
   "GeoIP_CN": {
-    "src_hash": "80f9f4dba8d8573a770157167617fbc9",
-    "updated_at": 1796983119,
+    "src_hash": "39d71b96f62d46b7ab294d58ceb6d62f",
+    "updated_at": 1797071090,
     "gen_ver": "v6.3",
-    "rule_count": 5424
+    "rule_count": 5431
   },
   "GeoSite_CN": {
-    "src_hash": "ed4e9f4b8988df969330818ac3bc1a93",
-    "updated_at": 1796983119,
+    "src_hash": "0540ea8512b3f33d7b314680fde82b2d",
+    "updated_at": 1797071090,
     "gen_ver": "v6.3",
-    "rule_count": 8113
+    "rule_count": 8114
   },
   "Gettyimages": {
     "src_hash": "4f00b938cca68b03731b209bd6589f12",
@@ -2941,7 +2941,7 @@
   },
   "STUN": {
     "src_hash": "a4c3af18f5801c1d71903be7bc24f5f0",
-    "updated_at": 1796983119,
+    "updated_at": 1797071090,
     "gen_ver": "v6.3",
     "rule_count": 366
   },
@@ -3151,7 +3151,7 @@
   },
   "Stripe": {
     "src_hash": "c49c6c0596e6f512ec8d561d84405d7c",
-    "updated_at": 1796983119,
+    "updated_at": 1797071090,
     "gen_ver": "v6.3",
     "rule_count": 1
   },
